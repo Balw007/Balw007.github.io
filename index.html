@@ -177,7 +177,7 @@ section h2.wait{clip-path:inset(0 0 100% 0);transform:translateY(46px)}
 .file{min-height:min(660px,calc(100vh - 150px));align-content:center;border:1px solid #ffffff14;box-shadow:0 -24px 60px #0009;margin-bottom:34px;transform-origin:50% 0;will-change:transform;animation:none}
 #nyaay{background:linear-gradient(145deg,#43231d,#24140f 70%)}#sep{background:linear-gradient(145deg,#17393a,#0f201f 70%)}#sol{background:linear-gradient(145deg,#4a3413,#261a0c 70%)}
 .name{font:800 clamp(52px,7vw,104px)/.9 var(--d);font-variation-settings:"wdth" 78;color:#fff2;margin-bottom:18px}
-@media(min-width:901px) and (min-height:740px){.file{position:sticky;top:92px}#sep{top:112px}#sol{top:132px;margin-bottom:0}}
+@media(min-width:901px) and (min-height:740px){.file{position:sticky;top:92px}#sep{top:132px}#sol{top:152px;margin-bottom:0}}
 
 /* journey with rolling year */
 .journey{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(28px,5vw,90px);margin-top:56px}
@@ -237,7 +237,7 @@ section h2.wait{clip-path:inset(0 0 100% 0);transform:translateY(46px)}
 .week .hd{background:none;color:var(--mute);min-height:30px}.week .on{background:#244a43}.week .lv{background:#3b4670}.week .gap{background:#a33b32}.week .fix{background:var(--brass);color:#1a110b}
 #rmsg{min-height:56px;margin:18px 0 12px}
 .door{width:min(250px,20vw)}.hall{gap:clamp(12px,3.6vw,60px)}
-@media(min-width:901px) and (min-height:740px){#sol{margin-bottom:34px}#ros{position:sticky;top:152px;margin-bottom:0}}
+@media(min-width:901px) and (min-height:740px){#sol{margin-bottom:34px}#ros{position:sticky;top:172px;margin-bottom:0}}
 @media(max-width:900px){.hall{flex-wrap:wrap;gap:16px;border:0}.door{width:42vw;border-bottom:7px solid #3a2a22}.week{gap:3px}.week span{font-size:11px;min-height:40px}}
 
 /* futuristic layer */
@@ -386,7 +386,7 @@ section{scroll-margin-top:96px}#doors{padding-bottom:0;min-height:0}#doors+#work
 #ask .console>div+div,#steps,#answer sup{display:none}
 #dcheck{background:linear-gradient(145deg,#123240,#0b1a22 70%)}
 #dcheck .demo img{display:block;width:100%;height:auto;border-radius:10px}
-@media(min-width:901px){#ros{margin-bottom:34px}#dcheck{position:sticky;top:172px;margin-bottom:0}}
+@media(min-width:901px) and (min-height:740px){#dcheck{position:sticky;top:112px}}
 .group button svg{width:16px;height:16px;margin-right:7px;vertical-align:-3px}
 </style>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23120d07%27/%3E%3Ctext x=%2732%27 y=%2745%27 font-size=%2740%27 text-anchor=%27middle%27 fill=%27%23d4b36a%27 font-family=%27Georgia,serif%27%3EB%3C/text%3E%3C/svg%3E"><link rel="canonical" href="https://balw007.github.io/"><meta property="og:url" content="https://balw007.github.io/"><meta name="twitter:card" content="summary"></head>
@@ -431,6 +431,22 @@ section{scroll-margin-top:96px}#doors{padding-bottom:0;min-height:0}#doors+#work
    <div class="explain" aria-live="polite"><strong id="pt"></strong><p id="pd"></p></div>
    <p class="feath">What it does</p>
    <ul class="feats two"><li><b>Research to the paragraph</b> Judgments filtered by court, year, Act and section; the Research Agent answers with the paragraphs it relied on.</li><li><b>Judgment reader</b> Full judgment numbered by paragraph, with a navigator, citations, who cites it, and an AI headnote you can check.</li><li><b>Citation check</b> Matches every citation in a draft to a judgment and paragraph; a citation is marked verified only when a model confirms the paragraph supports it or an advocate confirms it.</li><li><b>Matters</b> Each case with its stage, next hearing, orders, tasks, drafts, notes and saved authorities on one timeline.</li><li><b>Statutory deadlines</b> NI Act s.138 and s.142 dates worked out by fixed rules and moved past court holidays, never by AI.</li><li><b>Bare Acts and IPC to BNS</b> Sections linked to the judgments that discuss them, plus conversion between the old and new criminal laws.</li><li><b>Approvals and privacy</b> AI suggestions wait for an advocate and every decision is logged. With local Ollama models nothing leaves the machine; with the Anthropic API, Aadhaar, PAN, phone and account numbers are masked before sending, while party names are sent.</li></ul>
+  </div>
+ </article>
+ <article class="file" id="dcheck">
+  <div>
+   <div class="name" aria-hidden="true">DataCheckup</div>
+   <h3>Find what is wrong in a table before you trust it</h3>
+   <p>Upload a CSV, TSV, Excel, JSON or Parquet file and get a ranked list of problems in plain English, each with what to do about it.</p>
+   <p>Values are never changed behind your back, and every sentence is filled with calculated numbers, so the same file always gives the same findings.</p>
+   <p class="feath">What it does</p>
+   <ul class="feats"><li><b>Findings</b> Empty cells, duplicate rows, unusual values, inconsistent spelling and numbers stored as text.</li><li><b>Column map</b> The whole table at a glance, with gaps and problems marked.</li><li><b>Clean and export</b> Download the data without duplicate rows, or an HTML report.</li></ul>
+   <div class="tags"><span>Python</span><span>FastAPI</span><span>pandas</span><span>JavaScript</span><span>Plotly</span><span>Docker</span><span>pytest</span><span>Render</span></div>
+   <div class="row"><a class="btn solid" href="https://data-checkup.onrender.com" target="_blank" rel="noopener">Open the live app (first load can take up to a minute)</a><a class="btn" href="https://github.com/Balw007/Data-Checkup" target="_blank" rel="noopener">View the code</a></div>
+  </div>
+  <div class="demo">
+   <img src="https://raw.githubusercontent.com/Balw007/Data-Checkup/main/docs/results.jpg" alt="DataCheckup results for the sample file: what to fix first and a map of every column" width="1228" height="768" loading="lazy">
+   <p class="note">The live app on its made-up sample file.</p>
   </div>
  </article>
  <article class="file" id="sep">
@@ -479,22 +495,6 @@ section{scroll-margin-top:96px}#doors{padding-bottom:0;min-height:0}#doors+#work
    <p class="note">A small illustration with made-up names, not the live app.</p>
   </div>
  </article>
- <article class="file" id="dcheck">
-  <div>
-   <div class="name" aria-hidden="true">DataCheckup</div>
-   <h3>Find what is wrong in a table before you trust it</h3>
-   <p>Upload a CSV, TSV, Excel, JSON or Parquet file and get a ranked list of problems in plain English, each with what to do about it.</p>
-   <p>Values are never changed behind your back, and every sentence is filled with calculated numbers, so the same file always gives the same findings.</p>
-   <p class="feath">What it does</p>
-   <ul class="feats"><li><b>Findings</b> Empty cells, duplicate rows, unusual values, inconsistent spelling and numbers stored as text.</li><li><b>Column map</b> The whole table at a glance, with gaps and problems marked.</li><li><b>Clean and export</b> Download the data without duplicate rows, or an HTML report.</li></ul>
-   <div class="tags"><span>Python</span><span>FastAPI</span><span>pandas</span><span>JavaScript</span><span>Plotly</span><span>Docker</span><span>pytest</span><span>Render</span></div>
-   <div class="row"><a class="btn solid" href="https://data-checkup.onrender.com" target="_blank" rel="noopener">Open the live app (first load can take up to a minute)</a><a class="btn" href="https://github.com/Balw007/Data-Checkup" target="_blank" rel="noopener">View the code</a></div>
-  </div>
-  <div class="demo">
-   <img src="https://raw.githubusercontent.com/Balw007/Data-Checkup/main/docs/results.jpg" alt="DataCheckup results for the sample file: what to fix first and a map of every column" width="1228" height="768" loading="lazy">
-   <p class="note">The live app on its made-up sample file.</p>
-  </div>
- </article>
 </div>
 </section>
 
@@ -523,8 +523,8 @@ section{scroll-margin-top:96px}#doors{padding-bottom:0;min-height:0}#doors+#work
  <div class="matrix"><div id="groups"></div>
   <div class="proof"><p id="proofmsg" aria-live="polite"></p>
    <div data-p="Nyaay"><h3>Nyaay</h3><p>RAG legal assistant</p></div>
-   <div data-p="SepGuard"><h3>SepGuard</h3><p>Sepsis data quality research</p></div>
-   <div data-p="Sol Wave"><h3>Sol Wave</h3><p>Solar panel hotspot detection</p></div><div data-p="Smart Roster"><h3>Smart Roster</h3><p>Staff scheduling web app</p></div><div data-p="DataCheckup"><h3>DataCheckup</h3><p>Data quality checker</p></div>
+   <div data-p="DataCheckup"><h3>DataCheckup</h3><p>Data quality checker</p></div><div data-p="SepGuard"><h3>SepGuard</h3><p>Sepsis data quality research</p></div>
+   <div data-p="Sol Wave"><h3>Sol Wave</h3><p>Solar panel hotspot detection</p></div><div data-p="Smart Roster"><h3>Smart Roster</h3><p>Staff scheduling web app</p></div>
   </div>
  </div>
 </section>
